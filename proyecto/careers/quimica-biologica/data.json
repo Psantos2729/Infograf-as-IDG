@@ -1,0 +1,197 @@
+{
+ "orden": 12,
+ "grado": "Licenciatura en",
+ "nombre": "Química Biológica",
+ "articulo": "la",
+ "profesional": "Química Biológica",
+ "icono": "dna",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "dna",
+   "texto": "La Licenciatura en Química Biológica es una carrera científica orientada al estudio de los **procesos químicos y biológicos** que ocurren en los seres vivos."
+  },
+  {
+   "icono": "microscope",
+   "texto": "Forma profesionales capaces de analizar muestras biológicas, interpretar resultados de laboratorio, participar en **investigación científica** y contribuir al diagnóstico, prevención y control de enfermedades."
+  },
+  {
+   "icono": "flask-conical",
+   "texto": "Integra conocimientos de **química, biología, microbiología y bioquímica** para comprender los mecanismos que sustentan la vida y la salud."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Química Biológica suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "brain",
+    "texto": "Pensamiento científico y analítico"
+   },
+   {
+    "icono": "eye",
+    "texto": "Capacidad de observación y precisión"
+   },
+   {
+    "icono": "flask-conical",
+    "texto": "Manejo cuidadoso de técnicas de laboratorio"
+   },
+   {
+    "icono": "chart-no-axes-column",
+    "texto": "Interpretación de resultados experimentales"
+   },
+   {
+    "icono": "ruler",
+    "texto": "Rigor metodológico"
+   },
+   {
+    "icono": "puzzle",
+    "texto": "Resolución de problemas científicos"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación técnica y científica"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "La biología, la química y las ciencias de la salud",
+   "Comprender cómo funcionan las células y los organismos",
+   "Trabajar en laboratorio",
+   "Investigar causas de enfermedades",
+   "Analizar muestras y datos científicos",
+   "Contribuir al bienestar y la salud pública"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Química general, orgánica e inorgánica",
+   "Bioquímica",
+   "Microbiología",
+   "Inmunología",
+   "Parasitología",
+   "Hematología",
+   "Biología molecular",
+   "Fisiología",
+   "Análisis clínicos",
+   "Técnicas de laboratorio e instrumentación"
+  ],
+  "nota": "Además, realizarás prácticas intensivas en laboratorio desde los primeros años y, en muchos casos, prácticas supervisadas en hospitales o centros de diagnóstico."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Analizar muestras clínicas (sangre, orina, tejidos, entre otras)",
+   "Apoyar en el diagnóstico de enfermedades",
+   "Realizar pruebas microbiológicas y bioquímicas",
+   "Participar en investigación científica",
+   "Supervisar y gestionar laboratorios clínicos"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en Química Biológica puede desempeñarse como:",
+  "lista": [
+   "Analista de laboratorio clínico",
+   "Supervisor o jefe de laboratorio",
+   "Investigador en ciencias biomédicas",
+   "Especialista en microbiología o bioquímica",
+   "Profesional en control de calidad en laboratorios",
+   "Asesor técnico en empresas farmacéuticas o biotecnológicas"
+  ]
+ },
+ "donde": [
+  "Hospitales y clínicas",
+  "Laboratorios clínicos privados y públicos",
+  "Centros de investigación",
+  "Industria farmacéutica",
+  "Empresas de biotecnología",
+  "Instituciones de salud pública",
+  "Universidades"
+ ],
+ "donde_nota": "Es una carrera con alta responsabilidad social y constante demanda en el sector salud.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Microbiología clínica",
+    "icono": "microscope"
+   },
+   {
+    "texto": "Inmunología",
+    "icono": "shield-plus"
+   },
+   {
+    "texto": "Hematología",
+    "icono": "droplet"
+   },
+   {
+    "texto": "Biología molecular",
+    "icono": "dna"
+   },
+   {
+    "texto": "Genética",
+    "icono": "dna"
+   },
+   {
+    "texto": "Toxicología",
+    "icono": "flask-conical"
+   },
+   {
+    "texto": "Investigación biomédica",
+    "icono": "search"
+   },
+   {
+    "texto": "Salud pública",
+    "icono": "heart-pulse"
+   }
+  ],
+  "intro": []
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque te permite combinar el rigor científico con un impacto directo en la salud y bienestar de las personas. Es una profesión que requiere precisión, ética y compromiso, y ofrece oportunidades tanto en el ámbito clínico como en la investigación científica.",
+   "Es ideal para quienes desean contribuir al diagnóstico, prevención y estudio de enfermedades a través de la ciencia."
+  ],
+  "tags": [
+   {
+    "icono": "flask-conical",
+    "texto": "Rigor científico"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Investigación"
+   },
+   {
+    "icono": "shield-check",
+    "texto": "Prevención"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Química Biológica",
+  "estudia": "¿Qué se estudia en la Licenciatura en Química Biológica?",
+  "hace": "¿Qué hace un licenciado en Química Biológica?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Química Biológica",
+  "especializacion": "Áreas de especialización en Química Biológica",
+  "por_que": "¿Por qué elegir Licenciatura en Química Biológica?"
+ }
+}

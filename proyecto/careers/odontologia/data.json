@@ -1,0 +1,232 @@
+{
+ "orden": 8,
+ "grado": "Licenciatura en",
+ "nombre": "Odontología",
+ "articulo": "la",
+ "profesional": "Odontología",
+ "icono": "smile",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "smile",
+   "texto": "La Licenciatura en Odontología es una carrera orientada a la prevención, diagnóstico y tratamiento de enfermedades y problemas relacionados con la **salud bucal**."
+  },
+  {
+   "icono": "heart-pulse",
+   "texto": "Forma profesionales capaces de evaluar, tratar y promover **salud oral** en niños, jóvenes y adultos, contribuyendo al bienestar integral y calidad de vida de las personas."
+  },
+  {
+   "icono": "stethoscope",
+   "texto": "Combina conocimientos de ciencias de la salud, anatomía, fisiología, cirugía, **rehabilitación oral**, prevención y atención clínica."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Odontología suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por ciencias de la salud"
+   },
+   {
+    "icono": "hand",
+    "texto": "Habilidad manual y precisión"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "focus",
+    "texto": "Capacidad de concentración"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Empatía y trato con pacientes"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y analítico"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "calendar-check",
+    "texto": "Organización y disciplina"
+   },
+   {
+    "icono": "timer",
+    "texto": "Capacidad para trabajar bajo presión"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Las ciencias de la salud",
+   "Ayudar a mejorar calidad de vida de las personas",
+   "El trabajo clínico y atención de pacientes",
+   "Los procedimientos manuales y de precisión",
+   "La prevención y tratamiento de enfermedades",
+   "Trabajar en áreas médicas y de salud"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía y fisiología humana",
+   "Anatomía dental",
+   "Bioquímica",
+   "Microbiología",
+   "Patología oral",
+   "Cirugía dental",
+   "Rehabilitación oral",
+   "Ortodoncia básica",
+   "Odontopediatría",
+   "Periodoncia",
+   "Radiología dental",
+   "Salud pública y prevención oral"
+  ],
+  "nota": "Además, se realizan prácticas clínicas supervisadas, atención de pacientes, procedimientos odontológicos y actividades relacionadas con prevención y salud bucal."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Diagnosticar problemas de salud bucal",
+   "Realizar tratamientos odontológicos",
+   "Promover prevención y educación en salud oral",
+   "Participar en procesos de rehabilitación dental",
+   "Realizar procedimientos clínicos y quirúrgicos básicos",
+   "Elaborar planes de tratamiento odontológico",
+   "Participar en programas de salud pública y prevención"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Odontólogo/a general",
+   "Clínico/a dental",
+   "Especialista en salud bucal",
+   "Consultor/a en prevención oral",
+   "Coordinador/a de programas de salud dental",
+   "Investigador/a en odontología",
+   "Educador/a en salud oral",
+   "Supervisor/a clínico/a",
+   "Emprendedor/a en servicios odontológicos"
+  ]
+ },
+ "donde": [
+  "Clínicas odontológicas",
+  "Hospitales y centros de salud",
+  "Instituciones públicas de salud",
+  "Universidades y centros de investigación",
+  "Organismos internacionales",
+  "Clínicas privadas",
+  "Empresas relacionadas con salud y equipos dentales",
+  "Programas de salud pública",
+  "Consulta privada"
+ ],
+ "donde_nota": "Es una carrera con alta importancia en salud pública y bienestar integral, aunque requiere una fuerte formación práctica y clínica.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Ortodoncia",
+    "desc": "Relacionada con corrección de posición dental y alineación de mordida.",
+    "icono": "smile"
+   },
+   {
+    "texto": "Odontopediatría",
+    "desc": "Enfocada en atención odontológica infantil y adolescente.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Periodoncia",
+    "desc": "Relacionada con prevención y tratamiento de enfermedades de encías y tejidos de soporte dental.",
+    "icono": "shield-plus"
+   },
+   {
+    "texto": "Cirugía Oral y Maxilofacial",
+    "desc": "Orientada a procedimientos quirúrgicos relacionados con boca, mandíbula y rostro.",
+    "icono": "scissors"
+   },
+   {
+    "texto": "Rehabilitación Oral",
+    "desc": "Relacionada con restauración funcional y estética dental.",
+    "icono": "sparkles"
+   },
+   {
+    "texto": "Endodoncia",
+    "desc": "Enfocada en tratamiento de conductos y tejidos internos del diente.",
+    "icono": "activity"
+   },
+   {
+    "texto": "Salud Pública Odontológica",
+    "desc": "Relacionada con prevención y programas comunitarios de salud oral.",
+    "icono": "users"
+   },
+   {
+    "texto": "Implantología Oral",
+    "desc": "Orientada a colocación y rehabilitación mediante implantes dentales.",
+    "icono": "wrench"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "notas": [
+  {
+   "titulo": "Notas",
+   "lista": [
+    "La carrera de Odontología generalmente tiene una duración aproximada de 6 a 7 años, dependiendo de la universidad y del proceso de prácticas clínicas y graduación.",
+    "Además, es una de las carreras en las que menos becas internacionales suelen ofrecerse, especialmente en comparación con otras áreas académicas.",
+    "También debe considerarse que, además del costo de colegiaturas o matrícula, los estudiantes frecuentemente deben asumir gastos adicionales relacionados con instrumentos, materiales, equipo clínico y prácticas, lo que la convierte en una de las carreras universitarias más costosas."
+   ]
+  }
+ ],
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente a la salud, bienestar y calidad de vida de las personas mediante prevención, diagnóstico y tratamiento de problemas relacionados con salud bucal.",
+   "Es una carrera científica, práctica y altamente especializada, con oportunidades de desarrollo profesional en atención clínica, salud pública y servicios odontológicos."
+  ],
+  "tags": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "smile",
+    "texto": "Salud bucal"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Ciencia"
+   },
+   {
+    "icono": "trending-up",
+    "texto": "Desarrollo profesional"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Odontología",
+  "estudia": "¿Qué se estudia en la Licenciatura en Odontología?",
+  "hace": "¿Qué hace un profesional en Odontología?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Odontología",
+  "especializacion": "Áreas de especialización en Odontología",
+  "por_que": "¿Por qué elegir Licenciatura en Odontología?"
+ }
+}

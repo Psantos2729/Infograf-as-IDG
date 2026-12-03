@@ -1,0 +1,222 @@
+{
+ "orden": 2,
+ "grado": "Licenciatura en",
+ "nombre": "Fisioterapia",
+ "articulo": "la",
+ "profesional": "Fisioterapia",
+ "icono": "activity",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "activity",
+   "texto": "La Licenciatura en Fisioterapia es una carrera del área de Ciencias de la Salud orientada a la prevención, evaluación, tratamiento y rehabilitación de alteraciones del **movimiento y la función física** de las personas."
+  },
+  {
+   "icono": "accessibility",
+   "texto": "Forma profesionales capaces de ayudar a pacientes a recuperar, mantener o mejorar su movilidad, independencia y **calidad de vida** mediante técnicas terapéuticas, ejercicio físico, agentes físicos y programas de rehabilitación."
+  },
+  {
+   "icono": "bone",
+   "texto": "Combina conocimientos de anatomía, fisiología, biomecánica, rehabilitación, ejercicio terapéutico y **ciencias del movimiento humano**."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Fisioterapia suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por las ciencias de la salud"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Empatía y trato humanizado con pacientes"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de observación y análisis"
+   },
+   {
+    "icono": "hand",
+    "texto": "Habilidad para el trabajo manual"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Capacidad de comunicación interpersonal"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "hourglass",
+    "texto": "Perseverancia y paciencia"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Ayudar a mejorar la calidad de vida de las personas",
+   "Las ciencias de la salud",
+   "El movimiento y funcionamiento del cuerpo humano",
+   "La actividad física y la rehabilitación",
+   "Trabajar directamente con pacientes",
+   "Contribuir a la recuperación de lesiones y enfermedades"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía humana",
+   "Fisiología",
+   "Biomecánica",
+   "Kinesiología",
+   "Fisioterapia musculoesquelética",
+   "Fisioterapia neurológica",
+   "Fisioterapia cardiorrespiratoria",
+   "Rehabilitación física",
+   "Ejercicio terapéutico",
+   "Agentes físicos y electroterapia",
+   "Salud pública",
+   "Metodología de investigación"
+  ],
+  "nota": "Además, se realizan prácticas clínicas supervisadas en hospitales, clínicas, centros de rehabilitación y otras instituciones de salud."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Evaluar la condición física y funcional de los pacientes",
+   "Diseñar planes de rehabilitación individualizados",
+   "Aplicar técnicas fisioterapéuticas",
+   "Ayudar a prevenir lesiones y discapacidades",
+   "Participar en procesos de recuperación funcional",
+   "Promover estilos de vida saludables y actividad física",
+   "Colaborar con equipos multidisciplinarios de salud"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Fisioterapeuta",
+   "Especialista en rehabilitación física",
+   "Terapeuta deportivo",
+   "Profesional de fisioterapia hospitalaria",
+   "Coordinador/a de programas de rehabilitación",
+   "Consultor/a en salud y movimiento humano",
+   "Investigador/a en ciencias de la rehabilitación",
+   "Docente en ciencias de la salud",
+   "Emprendedor/a en servicios de fisioterapia"
+  ]
+ },
+ "donde": [
+  "Hospitales públicos y privados",
+  "Clínicas de rehabilitación",
+  "Centros de salud",
+  "Centros deportivos y de alto rendimiento",
+  "Equipos deportivos profesionales y amateur",
+  "Hogares y centros de atención para adultos mayores",
+  "Organismos internacionales relacionados con salud",
+  "Universidades y centros de investigación",
+  "Consulta privada"
+ ],
+ "donde_nota": "Es una carrera con alta demanda debido al envejecimiento de la población, el aumento de enfermedades crónicas, las lesiones deportivas y la creciente importancia de la rehabilitación física.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Fisioterapia Musculoesquelética",
+    "desc": "Relacionada con la prevención y tratamiento de lesiones de músculos, huesos, articulaciones y tejidos blandos.",
+    "icono": "bone"
+   },
+   {
+    "texto": "Fisioterapia Deportiva",
+    "desc": "Enfocada en prevención, tratamiento y rehabilitación de lesiones relacionadas con la actividad física y el deporte.",
+    "icono": "dumbbell"
+   },
+   {
+    "texto": "Fisioterapia Neurológica",
+    "desc": "Relacionada con la rehabilitación de pacientes con trastornos neurológicos como accidentes cerebrovasculares, lesiones medulares o enfermedades neurodegenerativas.",
+    "icono": "brain"
+   },
+   {
+    "texto": "Fisioterapia Cardiorrespiratoria",
+    "desc": "Orientada a la atención de pacientes con enfermedades cardíacas y respiratorias.",
+    "icono": "heart-pulse"
+   },
+   {
+    "texto": "Fisioterapia Pediátrica",
+    "desc": "Relacionada con la evaluación y rehabilitación de niños con alteraciones del desarrollo o discapacidades físicas.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Fisioterapia Geriátrica",
+    "desc": "Enfocada en la atención y rehabilitación de adultos mayores para mantener movilidad e independencia.",
+    "icono": "accessibility"
+   },
+   {
+    "texto": "Ergonomía y Salud Ocupacional",
+    "desc": "Relacionada con la prevención de lesiones y promoción del bienestar en entornos laborales.",
+    "icono": "briefcase"
+   },
+   {
+    "texto": "Investigación y Ciencias del Movimiento Humano",
+    "desc": "Orientada al estudio científico del movimiento, la rehabilitación y la calidad de vida.",
+    "icono": "microscope"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente a la recuperación, movilidad, independencia y bienestar de las personas mediante la prevención, tratamiento y rehabilitación de alteraciones físicas y funcionales.",
+   "Es una carrera humana, científica y dinámica, con amplias oportunidades de desarrollo profesional en salud, deporte, rehabilitación e investigación."
+  ],
+  "tags": [
+   {
+    "icono": "activity",
+    "texto": "Movilidad"
+   },
+   {
+    "icono": "accessibility",
+    "texto": "Independencia"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "dumbbell",
+    "texto": "Deporte"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Investigación"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Fisioterapia",
+  "estudia": "¿Qué se estudia en la Licenciatura en Fisioterapia?",
+  "hace": "¿Qué hace un profesional en Fisioterapia?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Fisioterapia",
+  "especializacion": "Áreas de especialización en Fisioterapia",
+  "por_que": "¿Por qué elegir Licenciatura en Fisioterapia?"
+ }
+}

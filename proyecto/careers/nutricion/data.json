@@ -1,0 +1,252 @@
+{
+ "orden": 4,
+ "grado": "Licenciatura en",
+ "nombre": "Nutrición",
+ "articulo": "la",
+ "profesional": "Nutrición",
+ "icono": "apple",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "apple",
+   "texto": "La Licenciatura en Nutrición es una carrera orientada al estudio de la **alimentación, los nutrientes** y su relación con la salud, el bienestar y la prevención de enfermedades."
+  },
+  {
+   "icono": "clipboard-list",
+   "texto": "Forma profesionales capaces de evaluar el estado nutricional de personas y comunidades, diseñar **planes de alimentación**, promover hábitos saludables y participar en programas relacionados con salud, alimentación y calidad de vida."
+  },
+  {
+   "icono": "book-open",
+   "texto": "Combina conocimientos de ciencias de la salud, biología, alimentación, fisiología, dietética y **educación nutricional**."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Nutrición suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por salud y bienestar"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de análisis y observación"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Empatía y comunicación interpersonal"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y científico"
+   },
+   {
+    "icono": "calendar-check",
+    "texto": "Organización y planificación"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Capacidad de investigación"
+   },
+   {
+    "icono": "scale",
+    "texto": "Ética profesional"
+   },
+   {
+    "icono": "megaphone",
+    "texto": "Educación y orientación alimentaria"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "La alimentación y hábitos saludables",
+   "Las ciencias de la salud",
+   "Ayudar a mejorar la calidad de vida de las personas",
+   "La prevención de enfermedades",
+   "Diseñar planes de alimentación",
+   "Promover bienestar y estilos de vida saludables"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Nutrición humana",
+   "Anatomía y fisiología",
+   "Bioquímica",
+   "Dietética",
+   "Evaluación nutricional",
+   "Nutrición clínica",
+   "Nutrición comunitaria",
+   "Bromatología y alimentos",
+   "Salud pública",
+   "Educación alimentaria y nutricional",
+   "Metodología de investigación",
+   "Higiene y seguridad alimentaria"
+  ],
+  "nota": "Además, se realizan prácticas supervisadas, evaluaciones nutricionales, estudios de casos y actividades relacionadas con promoción de salud y alimentación."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Evaluar estado nutricional de personas y grupos",
+   "Diseñar planes de alimentación",
+   "Promover hábitos saludables",
+   "Participar en programas de salud y nutrición",
+   "Desarrollar estrategias de educación alimentaria",
+   "Colaborar en prevención de enfermedades relacionadas con alimentación",
+   "Participar en investigaciones relacionadas con nutrición y salud"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Nutricionista",
+   "Dietista",
+   "Educador/a en nutrición y salud",
+   "Consultor/a en alimentación saludable",
+   "Especialista en evaluación nutricional",
+   "Coordinador/a de programas alimentarios",
+   "Investigador/a en nutrición",
+   "Asesor/a en bienestar y salud",
+   "Emprendedor/a en servicios de alimentación y nutrición"
+  ]
+ },
+ "donde": [
+  "Hospitales y clínicas",
+  "Centros de salud",
+  "Instituciones educativas",
+  "Organismos internacionales",
+  "Instituciones públicas",
+  "Empresas de alimentos y bebidas",
+  "Gimnasios y centros deportivos",
+  "Consultoras de salud y bienestar",
+  "Consulta privada"
+ ],
+ "donde_nota": "Es una carrera con creciente importancia debido al interés mundial en salud, prevención de enfermedades y alimentación saludable.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Nutrición Clínica",
+    "desc": "Relacionada con evaluación nutricional, dietoterapia y atención de pacientes en contextos hospitalarios y clínicos.",
+    "icono": "hospital"
+   },
+   {
+    "texto": "Nutrición y Dietética",
+    "desc": "Enfocada en planificación alimentaria, dietas, educación nutricional y promoción de hábitos saludables.",
+    "icono": "utensils"
+   },
+   {
+    "texto": "Nutrición Deportiva",
+    "desc": "Relacionada con alimentación y rendimiento físico en actividad deportiva y ejercicio.",
+    "icono": "dumbbell"
+   },
+   {
+    "texto": "Nutrición Comunitaria y Salud Pública",
+    "desc": "Orientada a programas de alimentación, prevención y promoción de salud en comunidades.",
+    "icono": "users"
+   },
+   {
+    "texto": "Promoción de la Salud y Prevención de Enfermedades Relacionadas con la Alimentación",
+    "desc": "Se enfoca en la educación alimentaria y la promoción de hábitos saludables para prevenir la malnutrición y reducir factores de riesgo de enfermedades crónicas relacionadas con la alimentación.",
+    "icono": "shield-check"
+   },
+   {
+    "texto": "Nutrición Materno infantil",
+    "desc": "Se centra en las necesidades nutricionales durante el embarazo, la lactancia y la infancia, con atención al crecimiento, el desarrollo y la formación de hábitos alimentarios.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Nutrición Infantil y Adolescente",
+    "desc": "Relacionada con crecimiento, desarrollo y alimentación en niñez y adolescencia.",
+    "icono": "smile"
+   },
+   {
+    "texto": "Nutrición Geriátrica",
+    "desc": "Enfocada en alimentación y bienestar durante envejecimiento y calidad de vida.",
+    "icono": "accessibility"
+   },
+   {
+    "texto": "Nutrición y Metabolismo",
+    "desc": "Estudia cómo el organismo utiliza los nutrientes y cómo los procesos metabólicos se relacionan con la salud y las enfermedades. Integra bases de fisiología, bioquímica y nutrición.",
+    "icono": "activity"
+   },
+   {
+    "texto": "Nutrición y Gastronomía",
+    "desc": "Relacionada con cocina saludable, alimentos funcionales y desarrollo de propuestas gastronómicas nutritivas.",
+    "icono": "chef-hat"
+   },
+   {
+    "texto": "Investigación en Nutrición y Alimentos",
+    "desc": "Enfocada en estudios científicos relacionados con alimentación, salud y nutrientes.",
+    "icono": "microscope"
+   },
+   {
+    "texto": "Gestión de Servicios de Alimentación",
+    "desc": "Comprende la planificación y administración de servicios de alimentación en hospitales, escuelas, empresas y otras instituciones, cuidando la calidad nutricional, la inocuidad y los costos.",
+    "icono": "clipboard-list"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, énfasis, menciones o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "variantes_intro": "Algunas universidades ofrecen variantes de esta carrera bajo nombres como:",
+  "variantes": [
+   "Nutrición Clínica",
+   "Nutrición y Dietética",
+   "Nutrición y Gastronomía",
+   "Nutrición Deportiva",
+   "Nutrición y Salud Pública",
+   "Nutrición y Alimentos Saludables"
+  ],
+  "variantes_cierre": "Estas variantes suelen incorporar mayores énfasis relacionados con salud clínica, alimentación terapéutica, educación nutricional, gastronomía saludable y prevención de enfermedades.",
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir al bienestar y salud de las personas mediante la promoción de hábitos alimentarios saludables y la prevención de enfermedades relacionadas con nutrición.",
+   "Es una carrera humana, científica y con amplias oportunidades de desarrollo profesional en salud, alimentación y bienestar."
+  ],
+  "tags": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "apple",
+    "texto": "Alimentación"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "shield-check",
+    "texto": "Prevención"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Ciencia"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Nutrición",
+  "estudia": "¿Qué se estudia en la Licenciatura en Nutrición?",
+  "hace": "¿Qué hace un profesional en Nutrición?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Nutrición",
+  "especializacion": "Áreas de especialización en Nutrición",
+  "por_que": "¿Por qué elegir Licenciatura en Nutrición?"
+ }
+}

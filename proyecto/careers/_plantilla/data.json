@@ -1,0 +1,74 @@
+{
+  "grado": "Licenciatura en",
+  "nombre": "Nombre de la carrera",
+  "articulo": "la",
+  "profesional": "profesional (ej. químico farmacéutico)",
+  "icono": "graduation-cap",
+  "imagen": "hero.jpg",
+  "definicion": [
+    {
+      "icono": "pill",
+      "texto": "…"
+    }
+  ],
+  "habilidades": {
+    "intro": "…",
+    "lista": [
+      {
+        "icono": "brain",
+        "texto": "…"
+      }
+    ],
+    "nota": "…"
+  },
+  "perfil": {
+    "intro": "…",
+    "lista": [
+      "…"
+    ],
+    "cierre": "…"
+  },
+  "estudia": {
+    "intro": "…",
+    "lista": [
+      "…"
+    ],
+    "nota": "…"
+  },
+  "hace": {
+    "intro": "…",
+    "lista": [
+      "…"
+    ]
+  },
+  "roles": {
+    "intro": "…",
+    "lista": [
+      "…"
+    ]
+  },
+  "donde": [
+    "…"
+  ],
+  "especializacion": {
+    "intro": "…",
+    "lista": [
+      {
+        "icono": "pill",
+        "texto": "…"
+      }
+    ]
+  },
+  "por_que": {
+    "parrafos": [
+      "…"
+    ],
+    "tags": [
+      {
+        "icono": "flask-conical",
+        "texto": "…"
+      }
+    ]
+  },
+  "_ayuda": "Cada 'lista' puede tener los elementos que necesites. **negrita** resalta palabras. Íconos: nombres de assets/icons/*.svg. Opcional: imagen_porque, titulos{}, creditos[]."
+}

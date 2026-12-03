@@ -1,0 +1,217 @@
+{
+ "orden": 15,
+ "grado": "Licenciatura en",
+ "nombre": "Terapia Respiratoria",
+ "articulo": "la",
+ "profesional": "Terapia Respiratoria",
+ "icono": "wind",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "wind",
+   "texto": "La Licenciatura en Terapia Respiratoria es una carrera del área de Ciencias de la Salud orientada a la prevención, evaluación, tratamiento y rehabilitación de personas con enfermedades o trastornos del **sistema respiratorio**."
+  },
+  {
+   "icono": "activity",
+   "texto": "Forma profesionales capaces de aplicar **terapias respiratorias**, operar equipos especializados de soporte ventilatorio, participar en el manejo de pacientes críticos y contribuir a la recuperación y mejora de la función pulmonar."
+  },
+  {
+   "icono": "stethoscope",
+   "texto": "Combina conocimientos de anatomía, fisiología, neumología, **cuidados intensivos**, tecnología médica y rehabilitación respiratoria."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Terapia Respiratoria suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por las ciencias de la salud"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de observación y análisis clínico"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Empatía y trato humanizado con pacientes"
+   },
+   {
+    "icono": "timer",
+    "texto": "Capacidad para trabajar bajo presión"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "users",
+    "texto": "Habilidades para el trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "monitor",
+    "texto": "Manejo de equipos y tecnología médica"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación efectiva"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Las ciencias de la salud",
+   "Ayudar a mejorar la calidad de vida de las personas",
+   "La atención clínica y hospitalaria",
+   "La tecnología aplicada a la medicina",
+   "El trabajo con pacientes en recuperación",
+   "Contribuir a la prevención y tratamiento de enfermedades"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía y fisiología humana",
+   "Anatomía y fisiología respiratoria",
+   "Fisiopatología respiratoria",
+   "Terapia respiratoria",
+   "Cuidados intensivos",
+   "Ventilación mecánica",
+   "Oxigenoterapia",
+   "Rehabilitación pulmonar",
+   "Farmacología",
+   "Emergencias médicas",
+   "Epidemiología y salud pública",
+   "Investigación en ciencias de la salud"
+  ],
+  "nota": "Además, se realizan prácticas clínicas supervisadas en hospitales, unidades de cuidados intensivos y centros especializados en atención respiratoria."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Evaluar la función respiratoria de los pacientes",
+   "Aplicar terapias respiratorias y pulmonares",
+   "Operar equipos de ventilación mecánica",
+   "Participar en la atención de pacientes críticos",
+   "Colaborar en programas de rehabilitación pulmonar",
+   "Desarrollar acciones de prevención y promoción de la salud respiratoria",
+   "Participar en investigaciones relacionadas con enfermedades respiratorias"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Terapeuta respiratorio/a",
+   "Especialista en ventilación mecánica",
+   "Profesional de cuidados respiratorios críticos",
+   "Coordinador/a de programas de rehabilitación pulmonar",
+   "Educador/a en salud respiratoria",
+   "Supervisor/a de servicios de terapia respiratoria",
+   "Investigador/a en salud respiratoria",
+   "Consultor/a en equipos y tecnología respiratoria",
+   "Docente en ciencias de la salud"
+  ]
+ },
+ "donde": [
+  "Hospitales públicos y privados",
+  "Unidades de cuidados intensivos (UCI)",
+  "Clínicas y centros de salud",
+  "Centros de rehabilitación pulmonar",
+  "Instituciones de salud pública",
+  "Organismos internacionales relacionados con salud",
+  "Empresas de equipos médicos",
+  "Universidades y centros de investigación",
+  "Programas de atención domiciliaria"
+ ],
+ "donde_nota": "Es una carrera con creciente demanda debido al aumento de enfermedades respiratorias crónicas, el envejecimiento de la población y la necesidad de profesionales especializados en cuidados respiratorios.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Cuidados Intensivos Respiratorios",
+    "desc": "Relacionada con atención de pacientes críticos que requieren soporte ventilatorio avanzado.",
+    "icono": "siren"
+   },
+   {
+    "texto": "Ventilación Mecánica",
+    "desc": "Enfocada en el manejo de ventiladores mecánicos y asistencia respiratoria especializada.",
+    "icono": "activity"
+   },
+   {
+    "texto": "Rehabilitación Pulmonar",
+    "desc": "Relacionada con recuperación y mejora de la función respiratoria en pacientes con enfermedades pulmonares.",
+    "icono": "wind"
+   },
+   {
+    "texto": "Terapia Respiratoria Pediátrica y Neonatal",
+    "desc": "Orientada a la atención de recién nacidos, niños y adolescentes con trastornos respiratorios.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Atención Respiratoria Domiciliaria",
+    "desc": "Relacionada con seguimiento y tratamiento de pacientes en sus hogares.",
+    "icono": "house"
+   },
+   {
+    "texto": "Función Pulmonar y Diagnóstico Respiratorio",
+    "desc": "Enfocada en pruebas diagnósticas y evaluación de la capacidad respiratoria.",
+    "icono": "chart-no-axes-column"
+   },
+   {
+    "texto": "Educación y Promoción de la Salud Respiratoria",
+    "desc": "Relacionada con prevención de enfermedades respiratorias y promoción de estilos de vida saludables.",
+    "icono": "megaphone"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente a la recuperación, bienestar y calidad de vida de personas con enfermedades respiratorias mediante el uso de conocimientos clínicos, tecnología médica y atención especializada.",
+   "Es una carrera humana, científica y altamente especializada, con amplias oportunidades de desarrollo profesional en hospitales, cuidados intensivos, rehabilitación pulmonar y servicios de salud."
+  ],
+  "tags": [
+   {
+    "icono": "activity",
+    "texto": "Recuperación"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Calidad de vida"
+   },
+   {
+    "icono": "cpu",
+    "texto": "Tecnología médica"
+   },
+   {
+    "icono": "graduation-cap",
+    "texto": "Especialización"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Terapia Respiratoria",
+  "estudia": "¿Qué se estudia en la Licenciatura en Terapia Respiratoria?",
+  "hace": "¿Qué hace un profesional en Terapia Respiratoria?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Terapia Respiratoria",
+  "especializacion": "Áreas de especialización en Terapia Respiratoria",
+  "por_que": "¿Por qué elegir Licenciatura en Terapia Respiratoria?"
+ }
+}

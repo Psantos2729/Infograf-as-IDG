@@ -1,0 +1,212 @@
+{
+ "orden": 11,
+ "grado": "Licenciatura en",
+ "nombre": "Psicología Clínica",
+ "articulo": "la",
+ "profesional": "Psicología Clínica",
+ "icono": "brain-circuit",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "brain",
+   "texto": "La Licenciatura en Psicología Clínica es una carrera orientada al estudio, evaluación, prevención e intervención de problemas relacionados con **salud mental**, emociones, conducta y bienestar psicológico."
+  },
+  {
+   "icono": "heart-handshake",
+   "texto": "Forma profesionales capaces de comprender y acompañar procesos emocionales y psicológicos de personas, familias y grupos, utilizando herramientas de **evaluación, orientación e intervención clínica**."
+  },
+  {
+   "icono": "clipboard-list",
+   "texto": "Combina conocimientos de psicología, **salud mental**, desarrollo humano, evaluación psicológica, psicopatología y procesos terapéuticos."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Psicología Clínica suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart",
+    "texto": "Empatía y sensibilidad humana"
+   },
+   {
+    "icono": "ear",
+    "texto": "Capacidad de escucha y comunicación"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Inteligencia emocional"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y analítico"
+   },
+   {
+    "icono": "eye",
+    "texto": "Observación y atención al detalle"
+   },
+   {
+    "icono": "lock",
+    "texto": "Ética profesional y confidencialidad"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Capacidad de investigación"
+   },
+   {
+    "icono": "puzzle",
+    "texto": "Resolución de problemas"
+   },
+   {
+    "icono": "shield-check",
+    "texto": "Manejo emocional y autocontrol"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Capacidad de adaptación y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Comprender emociones y comportamiento humano",
+   "Ayudar y orientar a otras personas",
+   "Escuchar y analizar situaciones emocionales",
+   "Los temas relacionados con salud mental",
+   "Trabajar en procesos de apoyo psicológico",
+   "Contribuir al bienestar emocional de las personas"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Psicología clínica",
+   "Desarrollo humano",
+   "Psicopatología",
+   "Evaluación psicológica",
+   "Neuropsicología",
+   "Técnicas de entrevista clínica",
+   "Psicoterapia",
+   "Psicología infantil y adolescente",
+   "Psicología de adultos",
+   "Salud mental comunitaria",
+   "Métodos de investigación",
+   "Ética profesional y legislación en salud mental"
+  ],
+  "nota": "Además, se realizan prácticas supervisadas, análisis de casos clínicos, procesos de evaluación y actividades relacionadas con salud mental y bienestar emocional."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Realizar evaluaciones psicológicas",
+   "Aplicar pruebas y técnicas de diagnóstico",
+   "Participar en procesos de orientación e intervención psicológica",
+   "Diseñar estrategias de apoyo emocional y bienestar",
+   "Trabajar en prevención y promoción de salud mental",
+   "Elaborar informes psicológicos",
+   "Participar en investigaciones relacionadas con salud mental"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Psicólogo/a clínico/a",
+   "Orientador/a psicológico/a",
+   "Evaluador/a psicológico/a",
+   "Facilitador/a de bienestar emocional",
+   "Consultor/a en salud mental",
+   "Coordinador/a de programas psicosociales",
+   "Investigador/a en salud mental",
+   "Especialista en apoyo emocional y psicológico",
+   "Emprendedor/a en servicios psicológicos"
+  ]
+ },
+ "donde": [
+  "Hospitales y clínicas",
+  "Centros de salud mental",
+  "Centros educativos",
+  "Organizaciones no gubernamentales",
+  "Instituciones públicas",
+  "Centros comunitarios",
+  "Organismos internacionales",
+  "Consultoras y centros de bienestar",
+  "Consulta privada"
+ ],
+ "donde_nota": "Es una carrera con creciente importancia debido al aumento de la atención hacia salud mental y bienestar emocional en distintos sectores de la sociedad.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Psicología Infantil y Adolescente",
+    "desc": "Relacionada con desarrollo emocional, conducta y procesos psicológicos en niñez y adolescencia.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Psicoterapia",
+    "desc": "Enfocada en modelos y técnicas de intervención psicológica y acompañamiento emocional.",
+    "icono": "message-circle"
+   },
+   {
+    "texto": "Neuropsicología Clínica",
+    "desc": "Relacionada con procesos cognitivos, funcionamiento cerebral y conducta.",
+    "icono": "brain-circuit"
+   },
+   {
+    "texto": "Psicología de la Salud",
+    "desc": "Orientada al bienestar emocional y acompañamiento en procesos relacionados con salud física y mental.",
+    "icono": "heart-pulse"
+   },
+   {
+    "texto": "Psicología Familiar y de Pareja",
+    "desc": "Relacionada con relaciones familiares, dinámica de pareja y orientación emocional.",
+    "icono": "users"
+   },
+   {
+    "texto": "Salud Mental Comunitaria",
+    "desc": "Enfocada en prevención, intervención y programas de apoyo psicosocial en comunidades.",
+    "icono": "house"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, énfasis, prácticas supervisadas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir al bienestar emocional y salud mental de las personas mediante procesos de evaluación, orientación y apoyo psicológico.",
+   "Es una carrera humana, dinámica y con amplias oportunidades de desarrollo profesional en salud mental, bienestar emocional e intervención psicosocial."
+  ],
+  "tags": [
+   {
+    "icono": "heart",
+    "texto": "Bienestar emocional"
+   },
+   {
+    "icono": "brain",
+    "texto": "Salud mental"
+   },
+   {
+    "icono": "clipboard-check",
+    "texto": "Evaluación"
+   },
+   {
+    "icono": "compass",
+    "texto": "Orientación"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Apoyo psicológico"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Psicología Clínica",
+  "estudia": "¿Qué se estudia en la Licenciatura en Psicología Clínica?",
+  "hace": "¿Qué hace un profesional en Psicología Clínica?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Psicología Clínica",
+  "especializacion": "Áreas de especialización en Psicología Clínica",
+  "por_que": "¿Por qué elegir Licenciatura en Psicología Clínica?"
+ }
+}

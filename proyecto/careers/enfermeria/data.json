@@ -1,0 +1,218 @@
+{
+ "orden": 1,
+ "grado": "Licenciatura en",
+ "nombre": "Enfermería",
+ "articulo": "la",
+ "profesional": "Enfermería",
+ "icono": "heart-pulse",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "heart-pulse",
+   "texto": "La Licenciatura en Enfermería es una carrera orientada al **cuidado integral de la salud** de las personas, familias y comunidades, mediante la prevención, atención, recuperación y rehabilitación de enfermedades."
+  },
+  {
+   "icono": "hospital",
+   "texto": "Forma profesionales capaces de brindar **atención médica y humana** a pacientes en diferentes etapas de la vida, colaborando con equipos multidisciplinarios en hospitales, clínicas y programas de salud pública."
+  },
+  {
+   "icono": "stethoscope",
+   "texto": "Combina conocimientos de **ciencias médicas**, biología, farmacología, salud pública, ética y atención clínica."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Enfermería suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-handshake",
+    "texto": "Vocación de servicio y empatía"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "users",
+    "texto": "Capacidad de trabajo en equipo"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación efectiva"
+   },
+   {
+    "icono": "search",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "timer",
+    "texto": "Capacidad para trabajar bajo presión"
+   },
+   {
+    "icono": "clipboard-check",
+    "texto": "Organización y disciplina"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y toma de decisiones"
+   },
+   {
+    "icono": "eye",
+    "texto": "Habilidades de observación clínica"
+   },
+   {
+    "icono": "stethoscope",
+    "texto": "Manejo de procedimientos y equipos médicos"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Ayudar y cuidar a otras personas",
+   "Las ciencias de la salud",
+   "Trabajar en hospitales y centros médicos",
+   "Aprender sobre el cuerpo humano",
+   "Colaborar con equipos médicos",
+   "Contribuir al bienestar y recuperación de pacientes"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía y fisiología humana",
+   "Microbiología",
+   "Farmacología",
+   "Enfermería clínica",
+   "Salud pública",
+   "Nutrición y dietética",
+   "Enfermería materno infantil",
+   "Enfermería pediátrica",
+   "Enfermería quirúrgica",
+   "Enfermería comunitaria",
+   "Bioética y legislación en salud",
+   "Administración de servicios de enfermería"
+  ],
+  "nota": "Además, se realizan prácticas hospitalarias, simulaciones clínicas y actividades comunitarias de atención en salud."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Brindar atención y cuidado integral a pacientes",
+   "Administrar medicamentos y tratamientos",
+   "Monitorear signos vitales y evolución clínica",
+   "Participar en procedimientos médicos",
+   "Educar a pacientes y comunidades sobre salud",
+   "Coordinar actividades de atención y prevención",
+   "Colaborar con médicos y otros profesionales de salud"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Enfermero/a profesional",
+   "Supervisor/a de enfermería",
+   "Coordinador/a de servicios de salud",
+   "Enfermero/a comunitario/a",
+   "Enfermero/a quirúrgico/a",
+   "Enfermero/a pediátrico/a",
+   "Educador/a en salud",
+   "Investigador/a en enfermería",
+   "Consultor/a en programas de salud"
+  ]
+ },
+ "donde": [
+  "Hospitales",
+  "Clínicas y centros de salud",
+  "Instituciones públicas de salud",
+  "Organismos internacionales",
+  "Centros comunitarios",
+  "Empresas y organizaciones privadas",
+  "Hogares y centros de atención especializada",
+  "Universidades y centros de investigación",
+  "Organizaciones no gubernamentales"
+ ],
+ "donde_nota": "Es una carrera con alta demanda laboral debido a la necesidad permanente de profesionales de salud en distintos sectores.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Enfermería pediátrica",
+    "icono": "baby"
+   },
+   {
+    "texto": "Enfermería quirúrgica",
+    "icono": "scissors"
+   },
+   {
+    "texto": "Enfermería comunitaria",
+    "icono": "users"
+   },
+   {
+    "texto": "Enfermería intensiva",
+    "icono": "activity"
+   },
+   {
+    "texto": "Enfermería materno infantil",
+    "icono": "heart"
+   },
+   {
+    "texto": "Salud pública",
+    "icono": "shield-plus"
+   },
+   {
+    "texto": "Gerencia de servicios de salud",
+    "icono": "briefcase"
+   },
+   {
+    "texto": "Enfermería geriátrica",
+    "icono": "accessibility"
+   },
+   {
+    "texto": "Enfermería en emergencias",
+    "icono": "siren"
+   },
+   {
+    "texto": "Investigación en salud y enfermería",
+    "icono": "microscope"
+   }
+  ],
+  "intro": []
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente al bienestar, cuidado y recuperación de las personas, desempeñando un papel fundamental en los sistemas de salud y atención médica.",
+   "Es una carrera humana, dinámica y con amplias oportunidades de desarrollo profesional y especialización."
+  ],
+  "tags": [
+   {
+    "icono": "heart-handshake",
+    "texto": "Cuidado"
+   },
+   {
+    "icono": "hand-heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "activity",
+    "texto": "Recuperación"
+   },
+   {
+    "icono": "trending-up",
+    "texto": "Desarrollo profesional"
+   },
+   {
+    "icono": "graduation-cap",
+    "texto": "Especialización"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Enfermería",
+  "estudia": "¿Qué se estudia en la Licenciatura en Enfermería?",
+  "hace": "¿Qué hace un profesional en Enfermería?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Enfermería",
+  "especializacion": "Áreas de especialización en Enfermería",
+  "por_que": "¿Por qué elegir Licenciatura en Enfermería?"
+ }
+}

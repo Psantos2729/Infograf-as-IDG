@@ -1,0 +1,218 @@
+{
+ "orden": 5,
+ "grado": "Licenciatura en",
+ "nombre": "Nutrición Clínica",
+ "articulo": "la",
+ "profesional": "Nutrición Clínica",
+ "icono": "hospital",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "hospital",
+   "texto": "La Licenciatura en Nutrición Clínica es una carrera orientada a la evaluación, prevención y **tratamiento nutricional** de personas con diferentes condiciones de salud y enfermedades."
+  },
+  {
+   "icono": "clipboard-list",
+   "texto": "Forma profesionales capaces de diseñar **planes de alimentación terapéuticos**, realizar evaluaciones nutricionales y participar en procesos de atención clínica y hospitalaria para contribuir al bienestar y recuperación de los pacientes."
+  },
+  {
+   "icono": "stethoscope",
+   "texto": "Combina conocimientos de ciencias de la salud, nutrición, fisiología, **dietoterapia**, bioquímica y evaluación clínica."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Nutrición Clínica suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por salud y bienestar"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de análisis y observación"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Empatía y comunicación interpersonal"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y científico"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Capacidad de investigación"
+   },
+   {
+    "icono": "calendar-check",
+    "texto": "Organización y planificación"
+   },
+   {
+    "icono": "scale",
+    "texto": "Ética profesional"
+   },
+   {
+    "icono": "megaphone",
+    "texto": "Educación y orientación alimentaria"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Las ciencias de la salud",
+   "La alimentación y nutrición",
+   "Ayudar a mejorar la calidad de vida de las personas",
+   "La prevención y tratamiento de enfermedades",
+   "Trabajar en hospitales y centros de salud",
+   "Diseñar planes de alimentación terapéuticos"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Nutrición clínica",
+   "Anatomía y fisiología",
+   "Bioquímica",
+   "Dietoterapia",
+   "Evaluación nutricional",
+   "Fisiopatología",
+   "Nutrición hospitalaria",
+   "Nutrición en enfermedades crónicas",
+   "Farmacología básica",
+   "Salud pública",
+   "Educación alimentaria y nutricional",
+   "Metodología de investigación"
+  ],
+  "nota": "Además, se realizan prácticas supervisadas, evaluaciones nutricionales, análisis de casos clínicos y actividades relacionadas con atención hospitalaria y salud."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Evaluar el estado nutricional de pacientes",
+   "Diseñar planes de alimentación terapéuticos",
+   "Participar en procesos de atención hospitalaria",
+   "Promover hábitos alimentarios saludables",
+   "Colaborar en prevención y tratamiento de enfermedades relacionadas con alimentación",
+   "Participar en programas de salud y nutrición",
+   "Elaborar estrategias de educación nutricional"
+  ]
+ },
+ "roles": {
+  "intro": "",
+  "lista": [
+   "Un profesional en esta área puede desempeñarse como:",
+   "Nutricionista clínico/a",
+   "Dietista clínico/a",
+   "Especialista en alimentación terapéutica",
+   "Educador/a en nutrición y salud",
+   "Consultor/a en alimentación saludable",
+   "Coordinador/a de programas nutricionales",
+   "Investigador/a en nutrición clínica",
+   "Asesor/a en salud y bienestar",
+   "Emprendedor/a en servicios de nutrición clínica"
+  ]
+ },
+ "donde": [
+  "Hospitales y clínicas",
+  "Centros de salud",
+  "Instituciones públicas de salud",
+  "Organismos internacionales",
+  "Centros especializados en nutrición",
+  "Empresas relacionadas con salud y bienestar",
+  "Consultoras de salud",
+  "Universidades y centros de investigación",
+  "Consulta privada"
+ ],
+ "donde_nota": "Es una carrera con creciente demanda debido al aumento de enfermedades relacionadas con alimentación y la importancia de la nutrición en prevención y recuperación de la salud.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Nutrición Hospitalaria",
+    "desc": "Relacionada con atención nutricional en hospitales y procesos clínicos especializados.",
+    "icono": "hospital"
+   },
+   {
+    "texto": "Dietoterapia",
+    "desc": "Enfocada en diseño de dietas terapéuticas para distintas enfermedades y condiciones médicas.",
+    "icono": "salad"
+   },
+   {
+    "texto": "Nutrición en Enfermedades Crónicas",
+    "desc": "Relacionada con alimentación en pacientes con diabetes, hipertensión, obesidad y otras enfermedades crónicas.",
+    "icono": "activity"
+   },
+   {
+    "texto": "Nutrición Infantil y Pediátrica",
+    "desc": "Orientada a alimentación, crecimiento y desarrollo en niñez y adolescencia.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Nutrición Geriátrica",
+    "desc": "Relacionada con alimentación y calidad de vida durante envejecimiento.",
+    "icono": "accessibility"
+   },
+   {
+    "texto": "Soporte Nutricional",
+    "desc": "Enfocada en nutrición enteral, parenteral y manejo nutricional especializado.",
+    "icono": "syringe"
+   },
+   {
+    "texto": "Investigación en Nutrición Clínica",
+    "desc": "Relacionada con estudios científicos sobre alimentación, salud y tratamiento nutricional.",
+    "icono": "microscope"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente al bienestar y recuperación de las personas mediante la prevención y tratamiento nutricional de enfermedades y condiciones de salud.",
+   "Es una carrera humana, científica y con amplias oportunidades de desarrollo profesional en hospitales, clínicas, salud pública y bienestar integral."
+  ],
+  "tags": [
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "activity",
+    "texto": "Recuperación"
+   },
+   {
+    "icono": "shield-check",
+    "texto": "Prevención"
+   },
+   {
+    "icono": "hospital",
+    "texto": "Hospitales"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Ciencia"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Nutrición Clínica",
+  "estudia": "¿Qué se estudia en la Licenciatura en Nutrición Clínica?",
+  "hace": "¿Qué hace un profesional en Nutrición Clínica?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Nutrición Clínica",
+  "especializacion": "Áreas de especialización en Nutrición Clínica",
+  "por_que": "¿Por qué elegir Licenciatura en Nutrición Clínica?"
+ }
+}

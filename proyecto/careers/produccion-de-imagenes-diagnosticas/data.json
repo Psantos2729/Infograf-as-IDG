@@ -1,0 +1,230 @@
+{
+ "orden": 9,
+ "grado": "Licenciatura en",
+ "nombre": "Producción de Imágenes Diagnósticas (Bioimágenes)",
+ "articulo": "la",
+ "profesional": "Producción de Imágenes Diagnósticas (Bioimágenes)",
+ "icono": "scan",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "scan",
+   "texto": "La Licenciatura en Producción de Imágenes Diagnósticas, también conocida en algunas universidades como Licenciatura en Bioimágenes, es una carrera del área de Ciencias de la Salud orientada a la obtención, procesamiento y análisis de **imágenes médicas** utilizadas para el diagnóstico, seguimiento y tratamiento de enfermedades."
+  },
+  {
+   "icono": "monitor",
+   "texto": "Forma profesionales capaces de operar **equipos especializados** de diagnóstico por imágenes, garantizar la calidad de los estudios y colaborar con médicos especialistas en la evaluación de pacientes."
+  },
+  {
+   "icono": "atom",
+   "texto": "Combina conocimientos de anatomía, fisiología, **física médica**, tecnología radiológica, informática médica y atención al paciente."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Producción de Imágenes Diagnósticas suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "cpu",
+    "texto": "Interés por las ciencias de la salud y la tecnología"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de observación y análisis"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad y ética profesional"
+   },
+   {
+    "icono": "ruler",
+    "texto": "Precisión en procedimientos técnicos"
+   },
+   {
+    "icono": "monitor",
+    "texto": "Manejo de equipos tecnológicos especializados"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación efectiva con pacientes y profesionales de la salud"
+   },
+   {
+    "icono": "shield-check",
+    "texto": "Capacidad para seguir protocolos de seguridad"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Las ciencias de la salud",
+   "La tecnología aplicada a la medicina",
+   "Los equipos médicos y la innovación tecnológica",
+   "Ayudar en el diagnóstico de enfermedades",
+   "El trabajo clínico y hospitalario",
+   "La combinación de salud, ciencia y tecnología"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía humana",
+   "Fisiología",
+   "Física médica",
+   "Radiología convencional",
+   "Tomografía computarizada (CT)",
+   "Resonancia magnética (MRI)",
+   "Ultrasonografía",
+   "Medicina nuclear",
+   "Protección radiológica",
+   "Informática aplicada a imágenes médicas",
+   "Procesamiento digital de imágenes",
+   "Investigación en ciencias de la salud"
+  ],
+  "nota": "Además, se realizan prácticas clínicas supervisadas en hospitales, clínicas y centros especializados de diagnóstico por imágenes."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Realizar estudios diagnósticos por imágenes",
+   "Operar equipos de radiología y diagnóstico avanzado",
+   "Aplicar protocolos de seguridad radiológica",
+   "Obtener imágenes médicas de alta calidad",
+   "Colaborar con médicos radiólogos y otros especialistas",
+   "Participar en procesos de diagnóstico y seguimiento de pacientes",
+   "Contribuir a la implementación de nuevas tecnologías diagnósticas"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Licenciado/a en Producción de Imágenes Diagnósticas",
+   "Tecnólogo/a en imágenes médicas",
+   "Especialista en radiología diagnóstica",
+   "Operador/a de tomografía computarizada",
+   "Operador/a de resonancia magnética",
+   "Especialista en ultrasonografía",
+   "Supervisor/a de servicios de imágenes diagnósticas",
+   "Investigador/a en tecnología médica",
+   "Docente en ciencias de la salud"
+  ]
+ },
+ "donde": [
+  "Hospitales públicos y privados",
+  "Clínicas especializadas",
+  "Centros de diagnóstico por imágenes",
+  "Instituciones de salud pública",
+  "Empresas de equipos médicos",
+  "Organismos internacionales relacionados con salud",
+  "Universidades y centros de investigación",
+  "Centros de medicina nuclear",
+  "Servicios de telemedicina y diagnóstico digital"
+ ],
+ "donde_nota": "Es una carrera con alta demanda debido al crecimiento de las tecnologías de diagnóstico y la necesidad de profesionales especializados en la obtención y manejo de imágenes médicas.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Radiología Diagnóstica",
+    "desc": "Relacionada con la obtención de imágenes mediante rayos X para diagnóstico médico.",
+    "icono": "scan"
+   },
+   {
+    "texto": "Tomografía Computarizada (CT)",
+    "desc": "Enfocada en el uso de equipos de tomografía para estudios anatómicos y funcionales avanzados.",
+    "icono": "scan-line"
+   },
+   {
+    "texto": "Resonancia Magnética (MRI)",
+    "desc": "Relacionada con la producción de imágenes detalladas mediante campos magnéticos y radiofrecuencia.",
+    "icono": "magnet"
+   },
+   {
+    "texto": "Ultrasonografía",
+    "desc": "Orientada a la utilización de ultrasonido para diagnóstico en diferentes especialidades médicas.",
+    "icono": "audio-waveform"
+   },
+   {
+    "texto": "Medicina Nuclear",
+    "desc": "Relacionada con el uso de radiofármacos para diagnóstico y evaluación funcional de órganos y tejidos.",
+    "icono": "atom"
+   },
+   {
+    "texto": "Protección Radiológica",
+    "desc": "Enfocada en seguridad, control de radiación y protección de pacientes y personal de salud.",
+    "icono": "shield-check"
+   },
+   {
+    "texto": "Informática e Inteligencia Artificial en Imágenes Médicas",
+    "desc": "Relacionada con procesamiento digital, análisis computacional y nuevas tecnologías aplicadas al diagnóstico.",
+    "icono": "cpu"
+   },
+   {
+    "texto": "Gestión de Servicios de Diagnóstico por Imágenes",
+    "desc": "Orientada a la administración y supervisión de departamentos de radiología e imágenes médicas.",
+    "icono": "briefcase"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "notas": [
+  {
+   "titulo": "Nota",
+   "parrafos": [
+    "Algunas universidades utilizan la denominación Producción de Imágenes Diagnósticas, mientras que otras emplean el término Bioimágenes o Imágenes Médicas. Aunque pueden existir diferencias curriculares entre instituciones, todas estas denominaciones se refieren a programas enfocados en la obtención y procesamiento de imágenes para apoyo al diagnóstico médico."
+   ]
+  }
+ ],
+ "por_que": {
+  "parrafos": [
+   "Porque permite combinar ciencias de la salud y tecnología para contribuir directamente al diagnóstico oportuno y tratamiento adecuado de los pacientes.",
+   "Es una carrera moderna, especializada y con alta demanda laboral, que ofrece oportunidades de desarrollo profesional en hospitales, centros de diagnóstico, investigación y tecnología médica."
+  ],
+  "tags": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Ciencias de la salud"
+   },
+   {
+    "icono": "cpu",
+    "texto": "Tecnología"
+   },
+   {
+    "icono": "search",
+    "texto": "Diagnóstico"
+   },
+   {
+    "icono": "briefcase",
+    "texto": "Demanda laboral"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Investigación"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Producción de Imágenes Diagnósticas (Bioimágenes)",
+  "estudia": "¿Qué se estudia en la Licenciatura en Producción de Imágenes Diagnósticas?",
+  "hace": "¿Qué hace un profesional en Producción de Imágenes Diagnósticas?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Producción de Imágenes Diagnósticas",
+  "especializacion": "Áreas de especialización en Producción de Imágenes Diagnósticas",
+  "por_que": "¿Por qué elegir Licenciatura en Producción de Imágenes Diagnósticas?"
+ }
+}

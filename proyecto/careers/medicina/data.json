@@ -1,0 +1,191 @@
+{
+ "orden": 3,
+ "grado": "",
+ "nombre": "Medicina",
+ "articulo": "la",
+ "profesional": "Medicina",
+ "icono": "stethoscope",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "stethoscope",
+   "texto": "La Medicina es una carrera de las **ciencias de la salud** dedicada al estudio del cuerpo humano, la prevención de enfermedades, el diagnóstico, tratamiento y rehabilitación de pacientes."
+  },
+  {
+   "icono": "heart-handshake",
+   "texto": "Combina conocimientos científicos, habilidades clínicas y un fuerte **compromiso ético y humano** con el bienestar de las personas y la sociedad."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Medicina suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "brain",
+    "texto": "Pensamiento científico y analítico"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de observación y atención al detalle"
+   },
+   {
+    "icono": "timer",
+    "texto": "Habilidad para resolver problemas clínicos y tomar decisiones bajo presión"
+   },
+   {
+    "icono": "lightbulb",
+    "texto": "Memoria comprensiva y razonamiento lógico"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación efectiva y empática con pacientes y equipos de salud"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Manejo del estrés y la presión emocional"
+   },
+   {
+    "icono": "clipboard-check",
+    "texto": "Disciplina, constancia y responsabilidad"
+   },
+   {
+    "icono": "hand-heart",
+    "texto": "Vocación de servicio y sensibilidad humana"
+   },
+   {
+    "icono": "hand",
+    "texto": "Buena psicomotricidad fina y coordinación mano-ojo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera** y la práctica clínica."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Ayudar a otras personas y trabajar con seres humanos",
+   "Las ciencias naturales (biología, química)",
+   "Entender cómo funciona el cuerpo humano",
+   "Resolver problemas complejos relacionados con la salud",
+   "Trabajar con responsabilidad y compromiso ético",
+   "Aprender de forma constante a lo largo de la vida"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Biología, anatomía y fisiología humana",
+   "Bioquímica y microbiología",
+   "Farmacología",
+   "Patología y fisiopatología",
+   "Semiología y diagnóstico clínico",
+   "Medicina interna, cirugía, pediatría, ginecología y obstetricia",
+   "Salud pública, epidemiología y ética médica"
+  ],
+  "nota": "Además, desde los primeros años se combinan clases teóricas con prácticas en laboratorios, hospitales y centros de salud."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Prevenir, diagnosticar y tratar enfermedades",
+   "Atender pacientes en diferentes etapas de la vida",
+   "Interpretar exámenes clínicos y de laboratorio",
+   "Tomar decisiones médicas basadas en evidencia científica",
+   "Acompañar a pacientes y familias en procesos de salud y enfermedad"
+  ]
+ },
+ "roles": {
+  "intro": "Un médico puede desempeñarse como:",
+  "lista": [
+   "Médico general en hospitales, clínicas o centros de salud",
+   "Médico especialista tras realizar estudios de posgrado (residencia médica)",
+   "Profesional de la salud pública y prevención de enfermedades",
+   "Investigador en ciencias médicas y biomédicas",
+   "Docente universitario en ciencias de la salud",
+   "Consultor en temas de salud, bioseguridad y gestión sanitaria",
+   "Emprendedor, creando su propia clínica, consultorio o servicios de salud especializados"
+  ]
+ },
+ "donde": [
+  "Hospitales públicos y privados",
+  "Clínicas y consultorios médicos",
+  "Centros de salud y atención primaria",
+  "Instituciones gubernamentales y organismos internacionales",
+  "Universidades y centros de investigación",
+  "ONGs y programas de salud comunitaria"
+ ],
+ "donde_nota": "Es una carrera con alta responsabilidad social y una demanda constante en todo el mundo.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Medicina Interna",
+    "icono": "stethoscope"
+   },
+   {
+    "texto": "Cirugía",
+    "icono": "scissors"
+   },
+   {
+    "texto": "Pediatría",
+    "icono": "baby"
+   },
+   {
+    "texto": "Ginecología y Obstetricia",
+    "icono": "venus"
+   },
+   {
+    "texto": "Medicina Familiar",
+    "icono": "house"
+   },
+   {
+    "texto": "Cardiología, Neurología, Oncología, entre otras subespecialidades",
+    "icono": "heart-pulse"
+   },
+   {
+    "texto": "Salud Pública y Epidemiología",
+    "icono": "globe"
+   },
+   {
+    "texto": "Investigación clínica y biomédica",
+    "icono": "microscope"
+   }
+  ],
+  "intro": [
+   "La Medicina ofrece una amplia variedad de especialidades, entre ellas:"
+  ]
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque es una carrera profundamente humana que te permite servir a los demás, generar un impacto directo en la calidad de vida de las personas y desarrollarte profesionalmente en múltiples áreas del conocimiento y la práctica médica."
+  ],
+  "tags": [
+   {
+    "icono": "heart-handshake",
+    "texto": "Servir a los demás"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Calidad de vida"
+   },
+   {
+    "icono": "trending-up",
+    "texto": "Desarrollo profesional"
+   },
+   {
+    "icono": "book-open",
+    "texto": "Conocimiento"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para Medicina",
+  "estudia": "¿Qué se estudia en Medicina?",
+  "hace": "¿Qué hace un médico?",
+  "roles": "Funciones y roles que puede desempeñar un médico",
+  "especializacion": "Áreas de especialización en Medicina",
+  "por_que": "¿Por qué elegir Medicina?"
+ }
+}

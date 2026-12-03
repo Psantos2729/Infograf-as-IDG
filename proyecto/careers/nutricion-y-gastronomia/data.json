@@ -1,0 +1,222 @@
+{
+ "orden": 7,
+ "grado": "Licenciatura en",
+ "nombre": "Nutrición y Gastronomía",
+ "articulo": "la",
+ "profesional": "Nutrición y Gastronomía",
+ "icono": "chef-hat",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "chef-hat",
+   "texto": "La Licenciatura en Nutrición y Gastronomía es una carrera orientada al estudio de la **alimentación saludable**, la nutrición y la preparación gastronómica, integrando conocimientos de ciencias de la salud y artes culinarias."
+  },
+  {
+   "icono": "utensils",
+   "texto": "Forma profesionales capaces de diseñar **propuestas gastronómicas nutritivas**, promover hábitos alimentarios saludables y desarrollar proyectos relacionados con alimentación, bienestar y gastronomía funcional."
+  },
+  {
+   "icono": "salad",
+   "texto": "Combina conocimientos de nutrición, dietética, gastronomía, alimentos, **cocina saludable**, salud y educación alimentaria."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Nutrición y Gastronomía suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "lightbulb",
+    "texto": "Creatividad e innovación culinaria"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por salud y bienestar"
+   },
+   {
+    "icono": "calendar-check",
+    "texto": "Capacidad de organización y planificación"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y científico"
+   },
+   {
+    "icono": "hand",
+    "texto": "Habilidades manuales y técnicas culinarias"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Comunicación interpersonal"
+   },
+   {
+    "icono": "megaphone",
+    "texto": "Educación y orientación alimentaria"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "La cocina y gastronomía",
+   "La alimentación saludable",
+   "Crear recetas y propuestas culinarias",
+   "Ayudar a mejorar calidad de vida mediante alimentación",
+   "La nutrición y bienestar",
+   "Combinar salud, creatividad y gastronomía"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Nutrición humana",
+   "Dietética",
+   "Gastronomía y técnicas culinarias",
+   "Cocina saludable",
+   "Bromatología y alimentos",
+   "Higiene y seguridad alimentaria",
+   "Evaluación nutricional",
+   "Gastronomía internacional",
+   "Nutrición clínica básica",
+   "Educación alimentaria y nutricional",
+   "Administración de servicios de alimentación",
+   "Innovación gastronómica"
+  ],
+  "nota": "Además, se realizan prácticas culinarias, diseño de menús saludables, evaluaciones nutricionales y proyectos relacionados con alimentación y gastronomía."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Diseñar menús saludables y equilibrados",
+   "Elaborar propuestas gastronómicas nutritivas",
+   "Promover hábitos alimentarios saludables",
+   "Coordinar servicios de alimentación",
+   "Participar en proyectos de educación nutricional",
+   "Desarrollar productos y recetas saludables",
+   "Integrar nutrición y gastronomía en proyectos de bienestar y salud"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Nutricionista gastronómico/a",
+   "Consultor/a en alimentación saludable",
+   "Diseñador/a de menús y propuestas culinarias",
+   "Coordinador/a de servicios de alimentación",
+   "Educador/a en nutrición y gastronomía",
+   "Especialista en cocina saludable",
+   "Asesor/a en bienestar y alimentación",
+   "Emprendedor/a gastronómico/a",
+   "Investigador/a en alimentación y gastronomía saludable"
+  ]
+ },
+ "donde": [
+  "Restaurantes y hoteles",
+  "Empresas de alimentos y bebidas",
+  "Hospitales y clínicas",
+  "Centros de bienestar y salud",
+  "Instituciones educativas",
+  "Empresas de catering y servicios alimentarios",
+  "Gimnasios y centros deportivos",
+  "Consultoras de nutrición y gastronomía",
+  "Emprendimientos gastronómicos y saludables"
+ ],
+ "donde_nota": "Es una carrera con creciente importancia debido al interés mundial en alimentación saludable, gastronomía funcional y bienestar integral.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Cocina Saludable",
+    "desc": "Relacionada con preparación de alimentos nutritivos y promoción de hábitos alimentarios equilibrados.",
+    "icono": "salad"
+   },
+   {
+    "texto": "Gastronomía Funcional",
+    "desc": "Enfocada en alimentos y preparaciones orientadas al bienestar y salud.",
+    "icono": "soup"
+   },
+   {
+    "texto": "Nutrición Clínica Aplicada",
+    "desc": "Relacionada con adaptación de menús y alimentación para distintas condiciones de salud.",
+    "icono": "hospital"
+   },
+   {
+    "texto": "Administración de Servicios de Alimentación",
+    "desc": "Orientada a gestión de restaurantes, comedores y servicios alimentarios.",
+    "icono": "store"
+   },
+   {
+    "texto": "Nutrición Deportiva y Alimentación Funcional",
+    "desc": "Relacionada con alimentación para actividad física y rendimiento deportivo.",
+    "icono": "dumbbell"
+   },
+   {
+    "texto": "Innovación y Desarrollo de Productos Alimenticios",
+    "desc": "Enfocada en creación de productos y propuestas gastronómicas saludables.",
+    "icono": "flask-conical"
+   },
+   {
+    "texto": "Educación Alimentaria y Nutricional",
+    "desc": "Relacionada con orientación, promoción de hábitos saludables y prevención de enfermedades.",
+    "icono": "book-open"
+   },
+   {
+    "texto": "Gastronomía Sostenible",
+    "desc": "Enfocada en alimentación responsable, aprovechamiento de recursos y sostenibilidad alimentaria.",
+    "icono": "leaf"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, énfasis, prácticas supervisadas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque permite integrar salud, nutrición y creatividad culinaria para promover bienestar y alimentación saludable mediante propuestas gastronómicas innovadoras.",
+   "Es una carrera dinámica, práctica y multidisciplinaria, con oportunidades de desarrollo profesional en salud, gastronomía, bienestar y servicios de alimentación."
+  ],
+  "tags": [
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "apple",
+    "texto": "Nutrición"
+   },
+   {
+    "icono": "chef-hat",
+    "texto": "Creatividad culinaria"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   },
+   {
+    "icono": "lightbulb",
+    "texto": "Innovación"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Nutrición y Gastronomía",
+  "estudia": "¿Qué se estudia en la Licenciatura en Nutrición y Gastronomía?",
+  "hace": "¿Qué hace un profesional en Nutrición y Gastronomía?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Nutrición y Gastronomía",
+  "especializacion": "Áreas de especialización en Nutrición y Gastronomía",
+  "por_que": "¿Por qué elegir Licenciatura en Nutrición y Gastronomía?"
+ }
+}

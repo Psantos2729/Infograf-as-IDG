@@ -1,0 +1,199 @@
+{
+ "orden": 13,
+ "grado": "Licenciatura en",
+ "nombre": "Química Farmacéutica",
+ "articulo": "la",
+ "profesional": "Química Farmacéutica",
+ "icono": "flask-conical",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "pill",
+   "texto": "La Química Farmacéutica es una disciplina de las **ciencias de la salud** que se dedica al estudio, desarrollo, análisis, producción y control de calidad de medicamentos y otras sustancias utilizadas para la prevención, diagnóstico y tratamiento de enfermedades."
+  },
+  {
+   "icono": "flask-conical",
+   "texto": "Esta carrera combina conocimientos de **química, biología, farmacología y tecnología farmacéutica** para garantizar que los medicamentos sean seguros, eficaces y de calidad."
+  },
+  {
+   "icono": "microscope",
+   "texto": "Los profesionales en esta área desempeñan un papel clave en la **investigación científica**, la industria farmacéutica y la protección de la salud pública."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Química Farmacéutica suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "brain",
+    "texto": "Pensamiento científico y analítico"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Interés por la química, biología y ciencias de la salud"
+   },
+   {
+    "icono": "flask-conical",
+    "texto": "Capacidad para trabajar en laboratorio"
+   },
+   {
+    "icono": "search",
+    "texto": "Atención al detalle y rigurosidad científica"
+   },
+   {
+    "icono": "chart-no-axes-column",
+    "texto": "Interpretación de datos y resultados experimentales"
+   },
+   {
+    "icono": "puzzle",
+    "texto": "Pensamiento crítico y resolución de problemas"
+   },
+   {
+    "icono": "scale",
+    "texto": "Responsabilidad ética en el manejo de medicamentos"
+   },
+   {
+    "icono": "clipboard-check",
+    "texto": "Organización y disciplina para el trabajo científico"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo en entornos de investigación"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "La química y el funcionamiento de los medicamentos",
+   "Los experimentos y el trabajo en laboratorio",
+   "Investigar y analizar sustancias químicas",
+   "Contribuir a mejorar la salud de las personas",
+   "La ciencia aplicada a la medicina"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "Durante la carrera se estudian áreas como:",
+  "lista": [
+   "Química general, orgánica e inorgánica",
+   "Química analítica",
+   "Bioquímica",
+   "Microbiología",
+   "Farmacología",
+   "Toxicología",
+   "Tecnología farmacéutica",
+   "Control de calidad de medicamentos",
+   "Legislación farmacéutica",
+   "Análisis clínico"
+  ],
+  "nota": "Además, los estudiantes realizan prácticas de laboratorio intensivas y proyectos de investigación, fundamentales para la formación científica."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Desarrollar y analizar medicamentos",
+   "Supervisar la producción de productos farmacéuticos",
+   "Garantizar la calidad y seguridad de medicamentos",
+   "Participar en investigaciones científicas",
+   "Asesorar sobre el uso adecuado de medicamentos",
+   "Contribuir al desarrollo de nuevos tratamientos"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en Química Farmacéutica puede desempeñarse como:",
+  "lista": [
+   "Investigador en desarrollo de medicamentos",
+   "Especialista en control de calidad farmacéutica",
+   "Responsable técnico en laboratorios farmacéuticos",
+   "Analista en laboratorios clínicos",
+   "Profesional en regulación sanitaria y farmacovigilancia",
+   "Docente e investigador universitario",
+   "Consultor científico en temas farmacéuticos"
+  ]
+ },
+ "donde": [
+  "Industria farmacéutica",
+  "Laboratorios clínicos",
+  "Hospitales y farmacias hospitalarias",
+  "Instituciones regulatorias de medicamentos",
+  "Universidades y centros de investigación",
+  "Empresas de biotecnología",
+  "Organismos de salud pública"
+ ],
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Desarrollo de medicamentos",
+    "icono": "pill"
+   },
+   {
+    "texto": "Química medicinal",
+    "icono": "flask-conical"
+   },
+   {
+    "texto": "Tecnología farmacéutica",
+    "icono": "factory"
+   },
+   {
+    "texto": "Control de calidad de medicamentos",
+    "icono": "shield-check"
+   },
+   {
+    "texto": "Farmacología y toxicología",
+    "icono": "syringe"
+   },
+   {
+    "texto": "Biotecnología farmacéutica",
+    "icono": "dna"
+   },
+   {
+    "texto": "Farmacovigilancia",
+    "icono": "activity"
+   },
+   {
+    "texto": "Investigación farmacéutica",
+    "icono": "microscope"
+   }
+  ],
+  "intro": [
+   "La Química Farmacéutica puede especializarse en diversas áreas, entre ellas:"
+  ]
+ },
+ "por_que": {
+  "parrafos": [
+   "Porque es una carrera que combina **ciencia, investigación y salud**, permitiendo contribuir al desarrollo de medicamentos seguros y eficaces que mejoran la calidad de vida de las personas.",
+   "Además, ofrece **diversas oportunidades laborales** en la industria farmacéutica, la investigación científica y el sector salud, con un impacto directo en la sociedad."
+  ],
+  "tags": [
+   {
+    "icono": "flask-conical",
+    "texto": "Ciencia"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Investigación"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "briefcase",
+    "texto": "Oportunidades laborales"
+   },
+   {
+    "icono": "users",
+    "texto": "Impacto en la sociedad"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para Química Farmacéutica",
+  "estudia": "¿Qué se estudia en Química Farmacéutica?",
+  "hace": "¿Qué hace un profesional en Química Farmacéutica?",
+  "roles": "Funciones y roles que puede desempeñar un químico farmacéutico",
+  "especializacion": "Áreas de especialización en Química Farmacéutica",
+  "por_que": "¿Por qué elegir Química Farmacéutica?"
+ }
+}

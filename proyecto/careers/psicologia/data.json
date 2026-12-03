@@ -1,0 +1,236 @@
+{
+ "orden": 10,
+ "grado": "Licenciatura en",
+ "nombre": "Psicología",
+ "articulo": "la",
+ "profesional": "Psicología",
+ "icono": "brain",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "brain",
+   "texto": "La Licenciatura en Psicología es una carrera orientada al estudio del **comportamiento humano**, los procesos mentales, las emociones, el aprendizaje y las relaciones sociales."
+  },
+  {
+   "icono": "users",
+   "texto": "Forma profesionales capaces de analizar, comprender y acompañar procesos relacionados con **salud mental**, desarrollo humano, aprendizaje, comportamiento organizacional y bienestar emocional en distintos contextos sociales, educativos y laborales."
+  },
+  {
+   "icono": "book-open",
+   "texto": "Combina conocimientos de ciencias sociales, salud, investigación, desarrollo humano, conducta y **evaluación psicológica**."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Psicología suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart",
+    "texto": "Empatía y sensibilidad humana"
+   },
+   {
+    "icono": "ear",
+    "texto": "Capacidad de escucha y comunicación"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico y analítico"
+   },
+   {
+    "icono": "eye",
+    "texto": "Observación y atención al detalle"
+   },
+   {
+    "icono": "microscope",
+    "texto": "Capacidad de investigación"
+   },
+   {
+    "icono": "lock",
+    "texto": "Ética profesional y confidencialidad"
+   },
+   {
+    "icono": "puzzle",
+    "texto": "Resolución de problemas"
+   },
+   {
+    "icono": "heart-handshake",
+    "texto": "Inteligencia emocional"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Capacidad de adaptación y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Comprender el comportamiento humano",
+   "Ayudar y orientar a otras personas",
+   "Escuchar y analizar situaciones emocionales y sociales",
+   "Investigar temas relacionados con mente y conducta",
+   "Trabajar en áreas de salud, educación o recursos humanos",
+   "Contribuir al bienestar y desarrollo de las personas"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Psicología general",
+   "Desarrollo humano",
+   "Psicología social",
+   "Psicología clínica",
+   "Psicología educativa",
+   "Psicología organizacional",
+   "Evaluación psicológica",
+   "Psicopatología",
+   "Neuropsicología",
+   "Métodos de investigación",
+   "Estadística aplicada",
+   "Ética profesional"
+  ],
+  "nota": "Además, se realizan prácticas supervisadas, estudios de casos, procesos de evaluación y proyectos de investigación relacionados con comportamiento humano y salud mental."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Analizar comportamiento y procesos emocionales",
+   "Aplicar pruebas y evaluaciones psicológicas",
+   "Participar en procesos de orientación y acompañamiento",
+   "Desarrollar proyectos de bienestar y desarrollo humano",
+   "Colaborar en procesos educativos y organizacionales",
+   "Participar en investigaciones psicológicas y sociales",
+   "Diseñar estrategias de intervención y apoyo psicosocial"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Psicólogo/a",
+   "Orientador/a y consejero/a",
+   "Analista de recursos humanos",
+   "Psicólogo/a educativo/a",
+   "Consultor/a organizacional",
+   "Investigador/a social y psicológico/a",
+   "Facilitador/a de desarrollo humano",
+   "Coordinador/a de programas psicosociales",
+   "Emprendedor/a en servicios de apoyo y bienestar"
+  ]
+ },
+ "donde": [
+  "Hospitales y clínicas",
+  "Centros educativos",
+  "Empresas y departamentos de recursos humanos",
+  "Organismos internacionales",
+  "Instituciones públicas",
+  "Organizaciones no gubernamentales",
+  "Centros comunitarios",
+  "Consultoras organizacionales",
+  "Centros de atención psicológica y bienestar"
+ ],
+ "donde_nota": "Es una carrera con oportunidades laborales en áreas de salud mental, educación, desarrollo humano y gestión organizacional.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Psicología Clínica",
+    "desc": "Relacionada con salud mental, evaluación psicológica, intervención terapéutica y acompañamiento emocional.",
+    "icono": "brain"
+   },
+   {
+    "texto": "Psicología Industrial u Organizacional",
+    "desc": "Enfocada en recursos humanos, liderazgo, clima laboral, selección de personal y comportamiento organizacional.",
+    "icono": "briefcase"
+   },
+   {
+    "texto": "Psicología Educativa",
+    "desc": "Relacionada con procesos de aprendizaje, orientación escolar y desarrollo educativo.",
+    "icono": "graduation-cap"
+   },
+   {
+    "texto": "Psicopedagogía",
+    "desc": "Orientada a dificultades de aprendizaje, apoyo educativo y procesos psicopedagógicos.",
+    "icono": "book-open"
+   },
+   {
+    "texto": "Neuropsicología",
+    "desc": "Relacionada con funcionamiento cerebral, conducta y procesos cognitivos.",
+    "icono": "brain-circuit"
+   },
+   {
+    "texto": "Psicología Social y Comunitaria",
+    "desc": "Enfocada en problemáticas sociales, trabajo comunitario y desarrollo humano colectivo.",
+    "icono": "users"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, énfasis, menciones o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "variantes_intro": "Algunas universidades ofrecen variantes de esta carrera bajo nombres como:",
+  "variantes": [
+   "Psicología Clínica",
+   "Psicología Industrial u Organizacional",
+   "Psicología Educativa",
+   "Psicopedagogía",
+   "Neuropsicología"
+  ],
+  "variantes_cierre": "Estas variantes suelen incorporar mayores énfasis relacionados con salud mental, educación, comportamiento organizacional, aprendizaje y evaluación psicológica.",
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "notas": [
+  {
+   "titulo": "Nota",
+   "parrafos": [
+    "La Psicología es una de las carreras más “híbridas” en clasificación académica, porque, dependiendo del enfoque, puede ubicarse tanto en Ciencias de la Salud como en Ciencias Sociales y Humanidades.",
+    "Sin embargo, para fines prácticos de clasificación académica y orientación vocacional, ubicaremos los cuatro programas más frecuentes a nivel de licenciatura de la siguiente forma:"
+   ],
+   "lista": [
+    "Licenciatura en Psicología — Ciencias de la Salud",
+    "Licenciatura en Psicología Clínica — Ciencias de la Salud",
+    "Licenciatura en Psicología Educativa — Ciencias Sociales",
+    "Licenciatura en Psicopedagogía — Ciencias Sociales"
+   ]
+  }
+ ],
+ "por_que": {
+  "parrafos": [
+   "Porque permite comprender el comportamiento humano y contribuir al bienestar emocional, educativo, social y organizacional de las personas y comunidades.",
+   "Es una carrera humana, versátil y con amplias oportunidades de desarrollo profesional en salud mental, educación, recursos humanos e intervención social."
+  ],
+  "tags": [
+   {
+    "icono": "brain",
+    "texto": "Comportamiento humano"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar emocional"
+   },
+   {
+    "icono": "graduation-cap",
+    "texto": "Educación"
+   },
+   {
+    "icono": "briefcase",
+    "texto": "Recursos humanos"
+   },
+   {
+    "icono": "users",
+    "texto": "Intervención social"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Psicología",
+  "estudia": "¿Qué se estudia en la Licenciatura en Psicología?",
+  "hace": "¿Qué hace un profesional en Psicología?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Psicología",
+  "especializacion": "Áreas de especialización en Psicología",
+  "por_que": "¿Por qué elegir Licenciatura en Psicología?"
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "orden": 14,
+ "grado": "Licenciatura en",
+ "nombre": "Terapia Ocupacional",
+ "articulo": "la",
+ "profesional": "Terapia Ocupacional",
+ "icono": "hand-helping",
+ "imagen": "hero.jpg",
+ "definicion": [
+  {
+   "icono": "accessibility",
+   "texto": "La Licenciatura en Terapia Ocupacional es una carrera del área de Ciencias de la Salud orientada a la promoción de la **autonomía, funcionalidad e inclusión** de personas que presentan limitaciones físicas, cognitivas, emocionales o sociales."
+  },
+  {
+   "icono": "clipboard-list",
+   "texto": "Forma profesionales capaces de evaluar las capacidades funcionales de las personas y diseñar **intervenciones terapéuticas** que les permitan participar de manera independiente en actividades cotidianas, educativas, laborales y recreativas."
+  },
+  {
+   "icono": "brain",
+   "texto": "Combina conocimientos de salud, rehabilitación, desarrollo humano, psicología, **neurociencias** y adaptación de entornos."
+  }
+ ],
+ "habilidades": {
+  "intro": "Un estudiante de Terapia Ocupacional suele desarrollar y fortalecer las siguientes habilidades:",
+  "lista": [
+   {
+    "icono": "heart",
+    "texto": "Empatía y sensibilidad humana"
+   },
+   {
+    "icono": "search",
+    "texto": "Capacidad de observación y análisis"
+   },
+   {
+    "icono": "lightbulb",
+    "texto": "Creatividad para resolver problemas"
+   },
+   {
+    "icono": "hourglass",
+    "texto": "Paciencia y perseverancia"
+   },
+   {
+    "icono": "message-circle",
+    "texto": "Habilidades de comunicación interpersonal"
+   },
+   {
+    "icono": "users",
+    "texto": "Trabajo en equipo interdisciplinario"
+   },
+   {
+    "icono": "calendar-check",
+    "texto": "Capacidad de planificación y organización"
+   },
+   {
+    "icono": "eye",
+    "texto": "Atención al detalle"
+   },
+   {
+    "icono": "brain",
+    "texto": "Pensamiento crítico"
+   },
+   {
+    "icono": "refresh-cw",
+    "texto": "Adaptabilidad y aprendizaje continuo"
+   }
+  ],
+  "nota": "No es necesario dominarlas todas al inicio; **muchas se desarrollan durante la carrera**."
+ },
+ "perfil": {
+  "intro": "Si te gusta:",
+  "lista": [
+   "Ayudar a mejorar la calidad de vida de las personas",
+   "Las ciencias de la salud y la rehabilitación",
+   "Trabajar con niños, adultos y adultos mayores",
+   "Promover la inclusión y autonomía",
+   "Buscar soluciones creativas a problemas cotidianos",
+   "Contribuir al bienestar físico, emocional y social"
+  ],
+  "cierre": "¡Esta carrera puede ser ideal para ti!"
+ },
+ "estudia": {
+  "intro": "",
+  "lista": [
+   "Anatomía y fisiología humana",
+   "Neurociencias",
+   "Psicología del desarrollo",
+   "Terapia ocupacional física",
+   "Terapia ocupacional pediátrica",
+   "Rehabilitación neurológica",
+   "Salud mental",
+   "Ergonomía y adaptación de entornos",
+   "Evaluación funcional",
+   "Inclusión y discapacidad",
+   "Metodología de investigación",
+   "Ética profesional"
+  ],
+  "nota": "Además, se realizan prácticas clínicas supervisadas, evaluaciones funcionales, programas de rehabilitación y actividades de intervención terapéutica en distintos contextos."
+ },
+ "hace": {
+  "intro": "Al graduarte, podrás:",
+  "lista": [
+   "Evaluar capacidades funcionales de las personas",
+   "Diseñar planes de intervención terapéutica",
+   "Promover independencia en actividades de la vida diaria",
+   "Participar en procesos de rehabilitación física y cognitiva",
+   "Adaptar espacios y herramientas para mejorar la funcionalidad",
+   "Apoyar procesos de inclusión educativa y laboral",
+   "Colaborar en equipos multidisciplinarios de salud y rehabilitación"
+  ]
+ },
+ "roles": {
+  "intro": "Un profesional en esta área puede desempeñarse como:",
+  "lista": [
+   "Terapeuta ocupacional",
+   "Especialista en rehabilitación funcional",
+   "Coordinador/a de programas de inclusión",
+   "Consultor/a en adaptación de entornos",
+   "Profesional de apoyo en salud mental",
+   "Especialista en rehabilitación pediátrica",
+   "Investigador/a en rehabilitación y discapacidad",
+   "Docente en ciencias de la salud",
+   "Emprendedor/a en servicios de rehabilitación"
+  ]
+ },
+ "donde": [
+  "Hospitales y centros de salud",
+  "Centros de rehabilitación física y neurológica",
+  "Clínicas privadas",
+  "Centros de educación especial",
+  "Instituciones educativas",
+  "Organizaciones que trabajan con discapacidad",
+  "Hogares y centros de atención para adultos mayores",
+  "Organismos internacionales",
+  "Programas comunitarios de salud y rehabilitación"
+ ],
+ "donde_nota": "Es una carrera con creciente importancia debido al envejecimiento de la población, el aumento de enfermedades crónicas y la necesidad de promover inclusión y calidad de vida.",
+ "especializacion": {
+  "lista": [
+   {
+    "texto": "Terapia Ocupacional Pediátrica",
+    "desc": "Relacionada con intervención en niños con trastornos del desarrollo, discapacidad o necesidades educativas especiales.",
+    "icono": "baby"
+   },
+   {
+    "texto": "Rehabilitación Física",
+    "desc": "Enfocada en recuperación funcional de personas con lesiones musculoesqueléticas o discapacidades físicas.",
+    "icono": "activity"
+   },
+   {
+    "texto": "Rehabilitación Neurológica",
+    "desc": "Relacionada con atención de personas con accidentes cerebrovasculares, traumatismos o enfermedades neurológicas.",
+    "icono": "brain"
+   },
+   {
+    "texto": "Salud Mental",
+    "desc": "Orientada a promover bienestar emocional, autonomía e integración social.",
+    "icono": "heart"
+   },
+   {
+    "texto": "Gerontología y Envejecimiento Activo",
+    "desc": "Relacionada con atención y rehabilitación de adultos mayores para mantener independencia y calidad de vida.",
+    "icono": "accessibility"
+   },
+   {
+    "texto": "Inclusión Educativa y Laboral",
+    "desc": "Enfocada en adaptación de entornos y apoyo para participación en actividades académicas y laborales.",
+    "icono": "graduation-cap"
+   },
+   {
+    "texto": "Ergonomía y Adaptación de Entornos",
+    "desc": "Relacionada con diseño y adecuación de espacios, herramientas y actividades para mejorar funcionalidad y seguridad.",
+    "icono": "wrench"
+   }
+  ],
+  "intro": [
+   "Durante el pregrado, muchas universidades permiten al estudiante profundizar en determinadas áreas mediante cursos especializados, prácticas clínicas o líneas de formación dentro del pensum académico.",
+   "Además, también existen programas de postgrado y especialización en varias de estas áreas."
+  ],
+  "subtitulo": "Principales áreas de especialización"
+ },
+ "notas": [
+  {
+   "titulo": "Nota",
+   "parrafos": [
+    "Aunque existen programas de licenciatura en Terapia Ocupacional, en muchos países es más frecuente encontrar programas de Técnico Universitario o Tecnólogo Universitario en Terapia Ocupacional. Las licenciaturas suelen ofrecer una formación más amplia, con mayores competencias en gestión, investigación, evaluación e intervención especializada."
+   ]
+  }
+ ],
+ "por_que": {
+  "parrafos": [
+   "Porque permite contribuir directamente a que las personas desarrollen, recuperen o mantengan su independencia y participación en las actividades de la vida diaria.",
+   "Es una carrera humana, interdisciplinaria y altamente gratificante, con amplias oportunidades de desarrollo profesional en rehabilitación, inclusión, salud y bienestar."
+  ],
+  "tags": [
+   {
+    "icono": "accessibility",
+    "texto": "Independencia"
+   },
+   {
+    "icono": "users",
+    "texto": "Inclusión"
+   },
+   {
+    "icono": "heart-pulse",
+    "texto": "Salud"
+   },
+   {
+    "icono": "activity",
+    "texto": "Rehabilitación"
+   },
+   {
+    "icono": "heart",
+    "texto": "Bienestar"
+   }
+  ]
+ },
+ "titulos": {
+  "habilidades": "Habilidades clave para la Licenciatura en Terapia Ocupacional",
+  "estudia": "¿Qué se estudia en la Licenciatura en Terapia Ocupacional?",
+  "hace": "¿Qué hace un profesional en Terapia Ocupacional?",
+  "roles": "Funciones y roles que puede desempeñar un licenciado en Terapia Ocupacional",
+  "especializacion": "Áreas de especialización en Terapia Ocupacional",
+  "por_que": "¿Por qué elegir Licenciatura en Terapia Ocupacional?"
+ }
+}

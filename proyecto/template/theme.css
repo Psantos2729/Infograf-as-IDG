@@ -1,0 +1,15 @@
+/* ============ TEMA (cambia aquí colores/tipografía para toda la serie) ============ */
+:root{
+  --navy:#0a1f4d;
+  --navy-2:#13306e;
+  --olive:#77761c;
+  --olive-soft:#eef0d8;
+  --ink:#1b2437;
+  --muted:#5a6479;
+  --line:#dfe3ec;
+  --paper:#ffffff;
+  --bg:#f3f5f9;
+  --radius:20px;
+  --font-title:'Montserrat','Poppins','Segoe UI',system-ui,sans-serif;
+  --font-body:'Open Sans','Inter','Segoe UI',system-ui,sans-serif;
+}

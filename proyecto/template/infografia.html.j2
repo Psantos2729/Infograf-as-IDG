@@ -1,0 +1,115 @@
+{#- Macros -#}
+{%- macro head(icono, titulo) -%}
+<div class="ch"><div class="ic">{{ icon(icono) }}</div><h2>{{ titulo }}</h2></div>
+{%- endmacro -%}
+{%- macro checks(items, cols=False, spread=False) -%}
+<ul class="checks{% if cols %} c2{% endif %}{% if spread %} spread{% endif %}">{% for it in items %}<li><span class="tick">{{ icon('check') }}</span><span>{{ it|md }}</span></li>{% endfor %}</ul>
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ T.pill }} · {{ c.grado }} {{ c.nombre }} · {{ brand.nombre }}</title>
+<meta name="description" content="{{ c.definicion[0].texto|striptags|replace('**','') }}">
+{% if web %}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap">{% endif %}
+<style>{{ css|safe }}</style>
+</head>
+<body>
+<article class="ig" id="infografia">
+
+  <header class="top">
+    <div class="pill"><span class="dot">{{ icon(c.icono) }}</span>{{ T.pill }}</div>
+    <img class="logo" src="{{ img('logo') }}" alt="{{ brand.nombre }}">
+  </header>
+
+  <section class="hero">
+    <div class="hero-l">
+      {% if c.grado %}<div class="kicker">{{ c.grado }}</div>{% endif %}
+      <h1{% if c.nombre|length > 30 %} class="long"{% endif %}><small>{{ T.que_es_pre }}</small>{{ c.nombre }}?</h1>
+      <div class="rule"></div>
+      {% for d in c.definicion %}
+      <div class="def"><div class="badge">{{ icon(d.icono) }}</div><p>{{ d.texto|md }}</p></div>
+      {% endfor %}
+    </div>
+    <div class="hero-r"><img src="{{ img('hero') }}" alt="{{ c.grado }} {{ c.nombre }}"></div>
+  </section>
+
+  <div class="grid" style="margin-top:6px">
+    <section class="card s7">
+      {{ head('brain', T.habilidades) }}
+      {% if c.habilidades.intro %}<p class="intro">{{ c.habilidades.intro }}</p>{% endif %}
+      <ul class="skills">{% for h in c.habilidades.lista %}<li><span class="sk">{{ icon(h.icono if h is mapping else 'sparkles') }}</span>{{ (h.texto if h is mapping else h) }}</li>{% endfor %}</ul>
+      {% if c.habilidades.nota %}<div class="note"><div><span class="ni">{{ icon('graduation-cap') }}</span><span>{{ c.habilidades.nota|md }}</span></div></div>{% endif %}
+    </section>
+    <section class="card s5 tint">
+      {{ head('user-round', T.perfil) }}
+      <p class="intro">{{ c.perfil.intro }}</p>
+      {{ checks(c.perfil.lista, spread=True) }}
+      <div class="cta"><span class="ni">{{ icon('thumbs-up') }}</span>{{ c.perfil.cierre }}</div>
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card s7">
+      {{ head('book-open', T.estudia) }}
+      <p class="intro">{{ c.estudia.intro }}</p>
+      {{ checks(c.estudia.lista, True) }}
+      {% if c.estudia.nota %}<div class="note"><div><span class="ni">{{ icon('microscope') }}</span><span>{{ c.estudia.nota|md }}</span></div></div>{% endif %}
+    </section>
+    <section class="card s5 tint">
+      {{ head('briefcase', T.hace) }}
+      <p class="intro">{{ c.hace.intro }}</p>
+      {{ checks(c.hace.lista, spread=True) }}
+      {% if c.hace.nota %}<div class="note"><div><span class="ni">{{ icon('users') }}</span><span>{{ c.hace.nota|md }}</span></div></div>{% endif %}
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card s7">
+      {{ head('target', T.roles) }}
+      {% if c.roles.intro %}<p class="intro">{{ c.roles.intro }}</p>{% endif %}
+      <div class="chips">{% for r in c.roles.lista %}<span class="chip">{{ r }}</span>{% endfor %}</div>
+    </section>
+    <section class="card s5 tint">
+      {{ head('building-2', T.donde) }}
+      {{ checks(c.donde, spread=True) }}
+      {% if c.donde_nota %}<div class="note"><div><span class="ni">{{ icon('trending-up') }}</span><span>{{ c.donde_nota|md }}</span></div></div>{% endif %}
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card s12">
+      {{ head('compass', T.especializacion) }}
+      {% set e = c.especializacion %}
+      {% if e.intro %}{% for p in ([e.intro] if e.intro is string else e.intro) %}<p class="intro">{{ p }}</p>{% endfor %}{% endif %}
+      {% if e.variantes %}<p class="intro">{{ e.variantes_intro }}</p><div class="chips var">{% for v in e.variantes %}<span class="chip navy">{{ v }}</span>{% endfor %}</div><p class="intro">{{ e.variantes_cierre }}</p>{% endif %}
+      {% if e.subtitulo %}<h3 class="sub">{{ e.subtitulo }}</h3>{% endif %}
+      <div class="tiles{% if e.lista[0].desc %} rich{% endif %}">{% for x in e.lista %}<div class="tile"><span class="ti">{{ icon(x.icono) }}</span><div>{{ x.texto }}{% if x.desc %}<p>{{ x.desc }}</p>{% endif %}</div></div>{% endfor %}</div>
+    </section>
+  </div>
+
+  {% for n in c.notas or [] %}
+  <div class="grid"><section class="card s12 aviso">
+    {{ head('info', n.titulo) }}
+    {% for p in n.parrafos or [] %}<p class="np">{{ p }}</p>{% endfor %}
+    {% if n.lista %}{{ checks(n.lista) }}{% endif %}
+  </section></div>
+  {% endfor %}
+
+  <section class="why">
+    <div class="why-l">
+      <h2><small>{{ T.pill }}</small>{{ T.por_que }}</h2>
+      {% for p in c.por_que.parrafos %}<p>{{ p|md }}</p>{% endfor %}
+    </div>
+    <div class="why-r"><img src="{{ img('why') }}" alt=""></div>
+    {% if c.por_que.tags %}<div class="tags" style="--n:{{ c.por_que.tags|length }}">{% for t in c.por_que.tags %}<div class="tag"><span class="ti">{{ icon(t.icono) }}</span>{{ t.texto }}</div>{% endfor %}</div>{% endif %}
+  </section>
+
+  <footer>
+    <div class="legal"><span class="li">{{ icon('lock') }}</span><p><strong>Todos los derechos reservados.</strong> {{ brand.aviso_legal }}</p></div>
+    <div class="credits">{% for k,v in c.creditos %}<span>{% if k %}<b>{{ k }}</b> {% endif %}{{ v }}</span>{% endfor %}</div>
+  </footer>
+</article>
+</body>
+</html>
